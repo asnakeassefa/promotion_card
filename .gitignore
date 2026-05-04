@@ -1,0 +1,17 @@
+# Dart/Flutter
+.dart_tool/
+.packages
+pubspec.lock
+build/
+*.g.dart
+
+# Example app — keep its pubspec.lock so CI gets reproducible deps
+!example/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
