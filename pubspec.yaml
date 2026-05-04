@@ -1,0 +1,16 @@
+name: promotion_card
+description: A flexible Flutter widget for promotion cards with built-in variants, RTL-aware overlay positioning, and Material 3 theme extension support.
+version: 1.0.0
+homepage: https://github.com/asnakeassefa/promotion_card
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
